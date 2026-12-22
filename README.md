@@ -2,15 +2,7 @@
   <img src="./banner.svg" width="100%" alt="Lucas Tadeu — Desenvolvimento de Software" />
   <br /><br />
   <p>
-    <a href="https://www.linkedin.com/in/lucas-tadeu-a27425229">
-      <img src="https://img.shields.io/badge/LinkedIn-1F2937?style=flat-square" alt="LinkedIn" />
-    </a>
-    <a href="mailto:lucastade3369@gmail.com">
-      <img src="https://img.shields.io/badge/E--mail-1F2937?style=flat-square" alt="E-mail" />
-    </a>
-    <a href="https://github.com/LucasTa9?tab=repositories">
-      <img src="https://img.shields.io/badge/Reposit%C3%B3rios-374151?style=flat-square" alt="Repositórios" />
-    </a>
+    <a href="https://www.linkedin.com/in/lucas-tadeu-a27425229"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=flat-square" alt="LinkedIn" /></a>&nbsp;<a href="mailto:lucastade3369@gmail.com"><img src="https://img.shields.io/badge/E--mail-1F2937?style=flat-square" alt="E-mail" /></a>&nbsp;<a href="https://github.com/LucasTa9?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-374151?style=flat-square" alt="Repositórios" /></a>
   </p>
 </div>
 
@@ -20,7 +12,7 @@
 
 Estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas** no Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (**IFSP — Campus Campos do Jordão**), com conclusão prevista para o **final de 2027**. Resido em **Pindamonhangaba, SP**, e estou em busca da minha primeira oportunidade de **estágio em desenvolvimento de software**.
 
-Tenho base prática em **Programação Orientada a Objetos**, **estruturas de dados**, **arquitetura modular** e **bancos de dados relacionais**, aplicada tanto em disciplinas acadêmicas quanto no desenvolvimento de sistemas interativos e jogos. Complemento minha formação com vivência em **pesquisa científica (PIBIFSP)** e **mentoria acadêmica inclusiva**.
+Tenho base prática em **Programação Orientada a Objetos**, **estruturas de dados**, **arquitetura modular** e **bancos de dados relacionais**, aplicada em disciplinas acadêmicas e no desenvolvimento de sistemas interativos, aplicações desktop e jogos. Complemento minha formação com vivência em **pesquisa científica (PIBIFSP)** e **mentoria acadêmica inclusiva**.
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
 
@@ -46,10 +38,10 @@ Tenho base prática em **Programação Orientada a Objetos**, **estruturas de da
 | Área | Tecnologias e Conceitos |
 | :--- | :--- |
 | **Linguagens** | Java · C++ · JavaScript |
-| **Web e Multimídia** | HTML5 · CSS3 · Node.js · Vite · Phaser 3 · Raylib |
+| **Web, Desktop e Multimídia** | HTML5 · CSS3 · Node.js · Vite · Phaser 3 · Raylib · Qt Creator (Qt Widgets) |
 | **Dados e Modelagem** | SQL · T-SQL · JSON · Diagramas de Classes UML |
-| **Engenharia de Software** | Programação Orientada a Objetos · Estruturas de Dados · Arquitetura Modular · Máquinas de Estados Finitos (FSM) |
-| **Ferramentas** | Git · GitHub · Visual Studio Code · Aseprite |
+| **Engenharia de Software** | Programação Orientada a Objetos · Estruturas de Dados · Arquitetura Modular · Máquinas de Estados Finitos (FSM) · Física e Colisões 2D · Eventos (Signals e Slots) |
+| **Ferramentas** | Git · GitHub · Visual Studio Code · MinGW/GCC |
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
 
@@ -60,43 +52,41 @@ Tenho base prática em **Programação Orientada a Objetos**, **estruturas de da
 
 Projeto desenvolvido no curso de Análise e Desenvolvimento de Sistemas (disciplina de Tópicos Avançados 1), no qual o jogador controla simultaneamente dois personagens (**Mauro** e o mascote cibernético **Tobi**) para explorar um laboratório controlado por uma IA hostil e resolver desafios lógicos.
 
-**Repositório:** [github.com/LucasTa9/CJOTAV1](https://github.com/LucasTa9/CJOTAV1)
+**Repositório e documentação completa:** [github.com/LucasTa9/CJOTAV1](https://github.com/LucasTa9/CJOTAV1)
 
 <details>
-<summary>Detalhes técnicos e execução local</summary>
+<summary>Resumo técnico e arquitetura</summary>
 
 - **Arquitetura:** código modular orientado a objetos organizado em `Scenes`, `Entities` (`Player`, `PetRobot`, `EnemyRobot`, `ChefaoFinal`) e `Rooms` (10 salas encapsuladas), documentado com Diagrama de Classes UML.
 - **Lógica e IA:** sentinelas controlados por Máquinas de Estados Finitos (FSM), progressão *lock-and-key*, controles assimétricos e batalha final com projéteis direcionados.
 - **Sistemas dinâmicos:** inventário e narrativa desacoplados em JSON, iluminação radial dinâmica, controle de trilhas sonoras (BGM) e minijogos (hacking sequencial, reparo elétrico e terminais com senha).
 
-**Execução local**
+</details>
 
-```bash
-git clone [https://github.com/LucasTa9/CJOTAV1.git](https://github.com/LucasTa9/CJOTAV1.git)
-cd CJOTAV1
-npm install
-npm run dev
-```
+---
 
-*(Disponível localmente em `http://localhost:5173/`)*
+### Aventura Slime *(2026)*
+*Jogo de plataforma 2D de precisão · C++, Raylib*
+
+Projeto autoral desenvolvido na disciplina de Programação Orientada a Objetos (IFSP), inspirado na mecânica de precisão de *Jump King*. O jogador controla uma *slime* ao longo de **8 fases contínuas** até alcançar a Estrela Solar, com motor físico próprio rodando a **60 quadros por segundo** e sem controle aéreo após o salto.
+
+<details>
+<summary>Resumo técnico e arquitetura</summary>
+
+- **Arquitetura Orientada a Objetos:** modularização em três classes principais (`Game`, `Slime` e `Platform`), documentada com Diagrama de Classes UML, com sobrecarga de construtores para plataformas retangulares estáticas, esféricas e móveis (`speedX`) e controle de telas via Máquina de Estados.
+- **Física híbrida e colisões:** implementação própria de gravidade, arco parabólico com pulo carregado (*jump charge*) e detecção de colisões *Círculo vs. Retângulo* (ponto mais próximo do retângulo, permitindo aderência e *wall-jump*) e *Círculo vs. Círculo* (cálculo de distância via Teorema de Pitágoras para obstáculos esféricos e objetivo final).
+- **Interface e recursos:** menu principal com seletor de fases e feedback visual nos botões, barra de carregamento de força do salto e trilha de áudio integrada.
 
 </details>
 
 ---
 
-### Hamstorm *(2025)*
-*Arena shooter roguelike 2D · C++, Raylib, Aseprite*
+### Calculadora Desktop em Qt *(2026)*
+*Aplicação desktop com interface gráfica · C++, Qt Creator (Qt Widgets), MinGW/GCC*
 
-Projeto acadêmico desenvolvido no contexto de Programação Orientada a Objetos, estruturado em ondas progressivas de combate, sistema de economia interna e gerenciamento completo de telas e estados.
+Estudo prático de Programação Orientada a Objetos desenvolvido na disciplina de POO (IFSP), baseado no tutorial *Qt Crash Course for Beginners* (canal Sciber). Integra interface gráfica construída no *Qt Designer* com lógica de operações básicas em C++ e geração de executável via *deploy*.
 
-<details>
-<summary>Detalhes técnicos e mecânicas</summary>
 
-- **Progressão e combate:** 5 ondas cronometradas com dificuldade crescente (de 30s até 90s na onda final), 5 tipos de inimigos (incluindo o chefe final), 3 armas e detecção de colisões e dano.
-- **Economia e evolução:** coleta de cristais com valores variáveis e loja entre ondas para aprimoramento de atributos (vida máxima, dano, velocidade, recuperação de vida e *dash*).
-- **Fluxo de aplicação:** controle de transições entre menu principal, seleção de personagem, partida, loja, vitória e derrota, com animações em *sprites* por quadro.
-
-</details>
 
 <p align="center"><img src="./divider.svg" width="100%" alt="" /></p>
 
