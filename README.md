@@ -19,7 +19,7 @@
 
 ## Sobre
 
-Estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas** no Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (**IFSP — Campus Campos do Jordão**), com conclusão prevista para o **final de 2027**. Resido em **Pindamonhangaba, SP**, e estou em busca da minha primeira oportunidade de **estágio em desenvolvimento de software**.
+Estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas** no Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (**IFSP — Campus Campos do Jordão**), com conclusão prevista para o **final de 2027**. Resido em **Pindamonhangaba, SP**, e busco um  **estágio em desenvolvimento de software**.
 
 Tenho base prática em **Programação Orientada a Objetos**, **estruturas de dados**, **arquitetura modular** e **bancos de dados relacionais**, aplicada tanto em disciplinas acadêmicas quanto no desenvolvimento de sistemas interativos e jogos. Complemento minha formação com vivência em **pesquisa científica (PIBIFSP)** e **mentoria acadêmica inclusiva**.
 
