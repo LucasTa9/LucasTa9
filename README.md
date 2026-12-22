@@ -1,31 +1,78 @@
-<!-- BANNER TOPO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:312e81,100:0891b2&height=180&section=header&text=LUCAS%20TADEU&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=PLAYER%201%20%7C%20SOFTWARE%20%26%20GAME%20DEV%20%7C%20ADS%202027&descAlignY=62&descSize=16" alt="Banner Lucas Tadeu" />
+  <h1>Lucas Tadeu</h1>
+  <p><strong>Análise e Desenvolvimento de Sistemas · Desenvolvimento de Software</strong></p>
+  <p>IFSP — Campus Campos do Jordão &nbsp;·&nbsp; Pindamonhangaba, SP &nbsp;·&nbsp; Formatura prevista: final de 2027</p>
+  <p>
+    <a href="https://www.linkedin.com/in/lucas-tadeu-a27425229">
+      <img src="https://img.shields.io/badge/LinkedIn-1F2937?style=flat-square" alt="LinkedIn" />
+    </a>
+    <a href="mailto:lucastade3369@gmail.com">
+      <img src="https://img.shields.io/badge/E--mail-1F2937?style=flat-square" alt="E-mail" />
+    </a>
+    <a href="https://github.com/LucasTa9?tab=repositories">
+      <img src="https://img.shields.io/badge/Reposit%C3%B3rios-374151?style=flat-square" alt="Repositórios" />
+    </a>
+  </p>
 </div>
 
-<!-- TEXTO DIGITADO ESTILO TERMINAL -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=%3E+PRESS+START:+Lucas+Tadeu;Player+1+%40+IFSP+Campos+do+Jord%C3%A3o;Main+Quest:+Est%C3%A1gio+em+Dev+(2027);Java+%E2%80%A2+C%2B%2B+%E2%80%A2+JavaScript+%E2%80%A2+SQL+%2F+T-SQL;Game+Dev:+Phaser+3+%26+Raylib" alt="Texto animado estilo terminal" />
-</div>
+---
 
-<div align="center">
-  <img src="https://img.shields.io/badge/SERVER-Pindamonhangaba--SP-0f172a?style=flat-square" alt="Localização" />
-  <img src="https://img.shields.io/badge/ADS_%7C_FORMATURA-2027-38BDF8?style=flat-square" alt="Graduação" />
-  <img src="https://img.shields.io/badge/PIBIFSP-ARTIGO_CONCLU%C3%8DDO-A855F7?style=flat-square" alt="PIBIFSP" />
-  <img src="https://img.shields.io/badge/STATUS-BUSCANDO_EST%C3%81GIO-22C55E?style=flat-square" alt="Buscando estágio" />
-</div>
+## Sobre
 
-<br />
+Estudante de **Tecnologia em Análise e Desenvolvimento de Sistemas** no Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (**IFSP — Campus Campos do Jordão**), com conclusão prevista para o **final de 2027**. Resido em **Pindamonhangaba, SP**, e estou em busca da minha primeira oportunidade de **estágio em desenvolvimento de software**.
 
-<!-- HUD PLAYER 1 -->
-```text
-╔════════════════════════════════════════════════════════════╗
-║  PLAYER 1   : Lucas Tadeu (@LucasTa9)                      ║
-║  CLASS      : Software & Game Developer                    ║
-║  SERVER     : Pindamonhangaba, SP (BR)                     ║
-║  GUILD      : IFSP Campos do Jordão | ADS (fim de 2027)    ║
-║  STATUS     : [ONLINE] Buscando Estágio                    ║
-╠════════════════════════════════════════════════════════════╣
-║  HP [██████████] 100/100       MP [██████████] 99/99       ║
-║  NEXT LEVEL : [██████░░░░] Estágio em Dev (2027)           ║
-╚════════════════════════════════════════════════════════════╝
+Tenho base prática em **Programação Orientada a Objetos**, **estruturas de dados**, **arquitetura modular** e **bancos de dados relacionais**, aplicada tanto em disciplinas acadêmicas quanto no desenvolvimento de sistemas interativos e jogos. Complemento minha formação com vivência em **pesquisa científica (PIBIFSP)** e **mentoria acadêmica inclusiva**.
+
+---
+
+## Experiência Acadêmica e Pesquisa
+
+#### Bolsista de Iniciação Científica — PIBIFSP
+*Instituto Federal de São Paulo (IFSP) · Ago/2025 – Mai/2026 · 20h semanais*
+
+- Desenvolvimento da pesquisa *"O Ensino e Aprendizagem de Língua Espanhola por meio de Games"*, sob orientação da Prof.ª Karin Claudia Nin Brauer.
+- Análise aplicada sobre como mecânicas de jogos contribuem para o engajamento e para o processo de ensino-aprendizagem, integrando tecnologia, design de experiência e metodologia científica.
+- Produção e entrega de **artigo científico** ao final do ciclo, com certificação institucional emitida pelo IFSP.
+
+#### Bolsista de Mentoria Inclusiva
+*Instituto Federal de São Paulo (IFSP) · 2º semestre/2026 · 4 meses*
+
+- Acompanhamento acadêmico individualizado de estudante com necessidades educacionais específicas, apoiando a organização dos estudos, a compreensão de conteúdos e o desenvolvimento de autonomia.
+- Atuação voltada à comunicação clara e adaptada, escuta ativa e resolução colaborativa de problemas.
+
+---
+
+## Competências Técnicas
+
+| Área | Tecnologias e Conceitos |
+| :--- | :--- |
+| **Linguagens** | Java · C++ · JavaScript |
+| **Web e Multimídia** | HTML5 · CSS3 · Node.js · Vite · Phaser 3 · Raylib |
+| **Dados e Modelagem** | SQL · T-SQL · JSON · Diagramas de Classes UML |
+| **Engenharia de Software** | Programação Orientada a Objetos · Estruturas de Dados · Arquitetura Modular · Máquinas de Estados Finitos (FSM) |
+| **Ferramentas** | Git · GitHub · Visual Studio Code · Aseprite |
+
+---
+
+## Projetos em Destaque
+
+### Adalgusta *(2026)*
+*Jogo 2D de exploração, furtividade e quebra-cabeças · JavaScript, Phaser 3.80.1, Vite 6, JSON*
+
+Projeto desenvolvido no curso de Análise e Desenvolvimento de Sistemas (disciplina de Tópicos Avançados 1), no qual o jogador controla simultaneamente dois personagens (**Mauro** e o mascote cibernético **Tobi**) para explorar um laboratório controlado por uma IA hostil e resolver desafios lógicos.
+
+**Repositório:** [github.com/LucasTa9/CJOTAV1](https://github.com/LucasTa9/CJOTAV1)
+
+<details>
+<summary>Detalhes técnicos e execução local</summary>
+
+- **Arquitetura:** código modular orientado a objetos organizado em `Scenes`, `Entities` (`Player`, `PetRobot`, `EnemyRobot`, `ChefaoFinal`) e `Rooms` (10 salas encapsuladas), documentado com Diagrama de Classes UML.
+- **Lógica e IA:** sentinelas controlados por Máquinas de Estados Finitos (FSM), progressão *lock-and-key*, controles assimétricos e batalha final com projéteis direcionados.
+- **Sistemas dinâmicos:** inventário e narrativa desacoplados em JSON, iluminação radial dinâmica, controle de trilhas sonoras (BGM) e minijogos (hacking sequencial, reparo elétrico e terminais com senha).
+- **Execução local:**
+
+```bash
+git clone [https://github.com/LucasTa9/CJOTAV1.git](https://github.com/LucasTa9/CJOTAV1.git)
+cd CJOTAV1
+npm install
+npm run dev
