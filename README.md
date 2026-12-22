@@ -64,15 +64,4 @@ Projeto desenvolvido no curso de Análise e Desenvolvimento de Sistemas (discipl
 **Repositório:** [github.com/LucasTa9/CJOTAV1](https://github.com/LucasTa9/CJOTAV1)
 
 <details>
-<summary>Detalhes técnicos e execução local</summary>
 
-- **Arquitetura:** código modular orientado a objetos organizado em `Scenes`, `Entities` (`Player`, `PetRobot`, `EnemyRobot`, `ChefaoFinal`) e `Rooms` (10 salas encapsuladas), documentado com Diagrama de Classes UML.
-- **Lógica e IA:** sentinelas controlados por Máquinas de Estados Finitos (FSM), progressão *lock-and-key*, controles assimétricos e batalha final com projéteis direcionados.
-- **Sistemas dinâmicos:** inventário e narrativa desacoplados em JSON, iluminação radial dinâmica, controle de trilhas sonoras (BGM) e minijogos (hacking sequencial, reparo elétrico e terminais com senha).
-- **Execução local:**
-
-```bash
-git clone [https://github.com/LucasTa9/CJOTAV1.git](https://github.com/LucasTa9/CJOTAV1.git)
-cd CJOTAV1
-npm install
-npm run dev
